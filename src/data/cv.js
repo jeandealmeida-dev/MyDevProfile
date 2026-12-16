@@ -308,6 +308,16 @@ const cv = {
         pt: 'Práticas e um plugin do Claude Code para construir apps com um time de agentes de IA: papéis (product manager, designer, developers e guardião de PR) com ferramentas e limites próprios, um board que move o trabalho entre eles e portões de qualidade antes de qualquer revisão. Usei para construir um app Flutter sozinho, em que 93% dos commits foram co-autorados por agentes.',
       },
     },
+    {
+      id: 'bovinoo',
+      name: 'Bovinoo',
+      kind: { en: 'Flutter app', pt: 'App Flutter' },
+      year: '2026',
+      text: {
+        en: 'Herd management app for iPhone and Android, built in Flutter with Firebase. It tracks each cow from insemination to calving and works offline. Built on my own, from scratch to publication, with a team of AI agents.',
+        pt: 'App de gestão de rebanho para iPhone e Android, feito em Flutter com Firebase. Acompanha cada vaca da inseminação ao parto e funciona offline. Construí sozinho, do zero até a publicação, com um time de agentes de IA.',
+      },
+    },
   ],
 
   skills: [
