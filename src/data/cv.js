@@ -17,8 +17,7 @@ const cv = {
     contacts: [
       { label: 'jeandealmeida.dev@gmail.com', href: 'mailto:jeandealmeida.dev@gmail.com' },
       { label: 'linkedin.com/in/jeanalmeida', href: 'https://www.linkedin.com/in/jeanalmeida/' },
-      { label: 'github.com/jeandealmeida-dev', href: 'https://github.com/jeandealmeida-dev' },
-      { label: 'jeandealmeida.dev', href: 'https://jeandealmeida.dev' },
+      { label: 'www.jeandealmeida.dev', href: 'https://www.jeandealmeida.dev' },
     ],
   },
 
@@ -234,8 +233,8 @@ const cv = {
         {
           id: 'sn-apps',
           text: {
-            en: 'Built Java Android apps for several clients, from healthcare to social media, including startup and government projects.',
-            pt: 'Desenvolvi apps Android em Java para vários clientes, da área médica a redes sociais, incluindo startups e projetos de governo.',
+            en: 'Built Java Android apps for several clients, from healthcare to social media.',
+            pt: 'Desenvolvi apps Android em Java para vários clientes, da área médica a redes sociais.',
           },
         },
         {
@@ -258,8 +257,8 @@ const cv = {
         {
           id: 'tv-fluig',
           text: {
-            en: 'Worked on the Android app for Fluig, TOTVS’s enterprise collaboration platform (social network, workflow and document management) used by companies across Brazil.',
-            pt: 'Trabalhei no app Android do Fluig, plataforma de colaboração corporativa da TOTVS (rede social, workflow e gestão de documentos) usada por empresas de todo o Brasil.',
+            en: 'Worked on the Android app for Fluig, TOTVS’s enterprise collaboration platform, used by companies across Brazil.',
+            pt: 'Trabalhei no app Android do Fluig, plataforma de colaboração corporativa da TOTVS usada por empresas de todo o Brasil.',
           },
         },
         {
@@ -282,8 +281,8 @@ const cv = {
         {
           id: 'sf-android',
           text: {
-            en: 'Started on .NET/C# web, then moved to Android. Built and published Java apps with SQLite and REST/JSON, including a field-service app for appliance technicians.',
-            pt: 'Comecei em web .NET/C# e passei para Android. Desenvolvi e publiquei apps Java com SQLite e REST/JSON, incluindo um app de campo para técnicos de linha branca.',
+            en: 'Started on .NET/C# web, then moved to Android. Built and published Java apps, including a field-service app for appliance technicians.',
+            pt: 'Comecei em web .NET/C# e passei para Android. Desenvolvi e publiquei apps Java, incluindo um app de campo para técnicos de linha branca.',
           },
         },
         {
@@ -304,8 +303,8 @@ const cv = {
       kind: { en: 'Claude Code plugin', pt: 'Plugin do Claude Code' },
       year: '2026',
       text: {
-        en: 'Practices and a Claude Code plugin for building apps with a team of AI agents: roles (product manager, designer, developers, PR gatekeeper) with their own tools and limits, a board that moves work between them, and quality gates before anything reaches review. I used it to build a Flutter app solo, where 93% of commits were co-authored by agents.',
-        pt: 'Práticas e um plugin do Claude Code para construir apps com um time de agentes de IA: papéis (product manager, designer, developers e guardião de PR) com ferramentas e limites próprios, um board que move o trabalho entre eles e portões de qualidade antes de qualquer revisão. Usei para construir um app Flutter sozinho, em que 93% dos commits foram co-autorados por agentes.',
+        en: 'Practices and a Claude Code plugin for building apps with a team of AI agents: roles with their own tools and limits, a board that moves work between them, and quality gates before review. I used it to build a Flutter app solo, with 93% of commits co-authored by agents.',
+        pt: 'Práticas e um plugin do Claude Code para construir apps com um time de agentes de IA: papéis com ferramentas e limites próprios, um board que move o trabalho entre eles e portões de qualidade antes da revisão. Usei para construir um app Flutter sozinho, com 93% dos commits co-autorados por agentes.',
       },
     },
     {
